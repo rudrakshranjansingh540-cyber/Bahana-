@@ -1,0 +1,6 @@
+{
+  "name": "BahanaBaazi",
+  "description": "A hilarious Indian comedy excuse generator for student life, desi parents, friends, and daily awkward situations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
